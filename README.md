@@ -2,7 +2,7 @@
 
 **DonutSMP** base-finding & utility client for **Minecraft 1.21.11**
 
-<img src="https://clientstash.github.io/img/67.png" width="600"/>
+<img src="https://cdn.corenexis.com/f/FXhA1IRc.png" width="600"/>
 
 ## Download 67 Client
 
@@ -19,7 +19,7 @@ If the button doesn't work, **[download here](../../releases/latest/download/67-
 
 ## What is 67 Client?
 
-**67 Client** is a free, client-side **DonutSMP** utility for **Minecraft 1.21.11**, built on **Fabric** and made for base and chunk finding. It stays lightweight and easy on your frames — install the JAR, launch the game, and you're ready to go.
+**67 Client** is a client-side **DonutSMP** utility for **Minecraft 1.21.11**, built on **Fabric** and made for base and chunk finding. It stays lightweight and easy on your frames — install the JAR, launch the game, and you're ready to go.
 
 Looking to **download 67 Client** for **DonutSMP**? Grab the latest **67 Client** build for **Minecraft 1.21.11** from the Releases below.
 
@@ -51,3 +51,7 @@ The **67 Client** JAR has been scanned on **VirusTotal**. Click below to head to
 2. Download the latest `67-Client-1.21.11.jar`.
 3. Place the JAR in your `.minecraft/mods` folder.
 4. Launch Minecraft with **Fabric Loader** installed.
+
+---
+
+*A free **DonutSMP** utility for **Minecraft 1.21.11** — **67 Client** is open to everyone. Grab the free **67 Client** download from the [Releases](../../releases) tab above.*
